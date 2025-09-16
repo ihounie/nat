@@ -1,0 +1,22 @@
+deepspeed==0.14.5
+deprecated
+accelerate==0.28.0
+protobuf
+beautifulsoup4==4.12.3
+click==8.1.7
+fschat==0.2.35
+# Requires split_torch_state_dict_into_shards for transformers integrations
+huggingface_hub>=0.25.0
+nltk==3.8.1
+numpy==1.26.4
+Requests==2.31.0
+sentence_transformers
+sympy==1.12
+termcolor==2.4.0
+timeout_decorator==0.5.0
+torch==2.1.2
+tqdm==4.66.1
+transformers==4.38.2
+sentencepiece==0.2.1
+peft==0.10.0
+wandb==0.17.9

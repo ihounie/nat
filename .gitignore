@@ -1,0 +1,10 @@
+data/keys.json
+data/checkpoints/
+wandb/
+.idea
+*__pycache__*
+*.pyc
+*.pkl
+*.csv
+*.slurm
+*.ipynb
